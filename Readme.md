@@ -17,6 +17,7 @@ _Desktop HTTP Clients with graphical user interfaces._
 - [adOmnia](https://github.com/Andrea-Cavallo/adOmnia) - Built for developers who need more than a simple HTTP client, OpenSource.
 - [API Test Base](https://apitestbase.io/) - Tool for integration testing a variety of APIs.
 - [Advanced REST Client](https://install.advancedrestclient.com/home) - Free and open source API testing tool.
+- [ApiForge](https://github.com/Zer-0ne/apiforge) - Native, local-first desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP (Rust + egui, MIT).
 - [Bruno](https://www.usebruno.com/) Fast and git-friendly open-source API client
 - [Cocoa Rest Client](https://mmattozzi.github.io/cocoa-rest-client/) (macOS) - A free open source, native Apple OS X app for testing HTTP/REST endpoints.
 - [FRequest](https://fabiobento512.github.io/FRequest/) - A fast, lightweight and open-source desktop application to make HTTP(s) requests.
