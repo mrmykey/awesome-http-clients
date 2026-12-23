@@ -38,6 +38,7 @@ _Desktop HTTP Clients with graphical user interfaces._
 - [RESTClient](https://github.com/wiztools/rest-client) - RESTClient is a Java application to test RESTful web services.
 - [Requester](https://github.com/kylebebak/Requester) - Powerful, modern HTTP/REST client for SublimeText.
 - [Requestly](https://requestly.com) - Open-source, Lightweight, Git-Friendly API Client Built for Modern Developers.
+- [SoapDeck](https://soapdeck.dev) (Windows, macOS, Linux) - Open-source desktop client for SOAP web services with WSDL import, WS-Security and test suites.
 - [Restk](https://restk.ai) (macOS) - Native API client with MCP integration for AI-assisted API development. Privacy-first — AI never sees real data.
 - [Retriever](https://fetchretriever.app) (macOS) - Free native Mac API client for REST, GraphQL, WebSockets and gRPC. Plain JSON on disk, no account, no Electron.
 - [Spectator](https://treagod.github.io/spectator/) (Linux) - Fully customizable way to test your APIs; native GTK
