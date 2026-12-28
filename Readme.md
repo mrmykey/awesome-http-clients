@@ -57,6 +57,7 @@ _HTTP Clients accessible from terminal._
 - [curlie](https://rs.github.io/curlie/) - The power of curl, the ease of use of httpie.
 - [curlx](https://curlx.dev/) - API Interaction with history, collections and more.
 - [Flexiberry CLI](https://www.npmjs.com/package/@flexiberry/cli) ([repo](https://github.com/flexiberry/flexiberry)) - Command-line interface for running sequential API workflows.
+- [httpc](https://github.com/dan323/http-client) (Windows, macOS, Linux) - Runs plain-text `.http` files with assertions, request chaining and JUnit reports. Open source, no account.
 
 ## WEB
 
