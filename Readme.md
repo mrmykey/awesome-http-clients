@@ -62,6 +62,7 @@ _HTTP Clients accessible from terminal._
 
 _Web based HTTP Clients (Websites, Browser extensions)._
 
+- [API Tester](https://api-tester.com/) - Free online API tester: send GET, POST, PUT, PATCH and DELETE requests with headers, auth and a body, and read the status, headers, timing and body. No account needed.
 - [Hoppscotch](https://hoppscotch.io/) - Open source API development ecosystem.
 - [Parsistent](https://parsistent.com) - Free browser-based toolkit: HTTP request tester with proxy & anti-bot detection, CSS selector, XPath, regex, JSON
   formatter, diff checker.
