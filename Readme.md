@@ -35,6 +35,7 @@ _Desktop HTTP Clients with graphical user interfaces._
 - [Nightingale](https://nightingale.rest/) (Windows) - A modern, resource-efficient REST API client for Windows.
 - [Paw](https://paw.cloud/) (macOS) - Fast and feature rich native macOS application.
 - [Postman](https://www.postman.com/product/rest-client/) - Complete API development environment.
+- [Postman GPUI](https://github.com/847850277/postman-gpui) (Windows, macOS, Linux) - Native Rust and GPUI HTTP client with a single-binary CLI and MCP server for Git-native HTTP and SQL E2E testing.
 - [RESTClient](https://github.com/wiztools/rest-client) - RESTClient is a Java application to test RESTful web services.
 - [Requester](https://github.com/kylebebak/Requester) - Powerful, modern HTTP/REST client for SublimeText.
 - [Requestly](https://requestly.com) - Open-source, Lightweight, Git-Friendly API Client Built for Modern Developers.
