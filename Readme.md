@@ -43,6 +43,7 @@ _Desktop HTTP Clients with graphical user interfaces._
 - [Spectator](https://treagod.github.io/spectator/) (Linux) - Fully customizable way to test your APIs; native GTK
 - [Test Mace](https://testmace.com/) - Tool for working with an API and creating automated API tests.
 - [Thunder Client](https://www.thunderclient.com/) - A lightweight Rest API Client Extension for VS Code.
+- [Transfuse](https://transfuseapp.com) (Windows, macOS, Linux) - Free, open-source 1.9 MB API client. Imports Postman and Bruno collections, keeps requests as plain `.http` files, no account.
 - [Voiden](https://voiden.md/) - Markdown Based Offline API Client with linked blocks - No Sign in required
 - [WebMaestro](https://www.getwebmaestro.com/) (Windows) - Powerful and simple REST and SOAP tools for developers and testers.
 - [YaakApp](https://yaak.app/) - Yaak helps you interact with REST, GraphQL, and gRPC and Websocket.
