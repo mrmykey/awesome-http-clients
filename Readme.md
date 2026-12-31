@@ -30,6 +30,7 @@ _Desktop HTTP Clients with graphical user interfaces._
 - [Insomnia](https://insomnia.rest/products/insomnia) - API client for GraphQL, REST, and gRPC.
 - [Kaja](https://kaja.tools) (macOS, Docker) - A code-based UI for exploring and calling gRPC and Twirp APIs.
 - [Kreya](https://kreya.app/) - gRPC and REST client; Calling APIs made easy
+- [LocalAPI](https://marketplace.visualstudio.com/items?itemName=fancool.localapi) - VS Code REST API client extension with no login, local Git-friendly JSON collections, Postman/cURL import, and pm.test scripts.
 - [Milkman](https://github.com/warmuuh/milkman) - An Extensible Request/Response Workbench.
 - [Mongrel](https://www.visorcraft.com/mongrel) (Windows, macOS, Linux) - Desktop workbench with an HTTP/REST, GraphQL, WebSocket, and gRPC API client.
 - [Nightingale](https://nightingale.rest/) (Windows) - A modern, resource-efficient REST API client for Windows.
