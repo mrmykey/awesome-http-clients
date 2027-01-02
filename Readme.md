@@ -65,6 +65,7 @@ _Web based HTTP Clients (Websites, Browser extensions)._
 - [Hoppscotch](https://hoppscotch.io/) - Open source API development ecosystem.
 - [Parsistent](https://parsistent.com) - Free browser-based toolkit: HTTP request tester with proxy & anti-bot detection, CSS selector, XPath, regex, JSON
   formatter, diff checker.
+- [Postie](https://shivammahajan.com/postie/) - Import a cURL request into a browser tab and rerun it with session variables, without an account.
 - [Requestly](https://requestly.com) - Open-source, Lightweight, Git-Friendly API Client Built for Modern Developers.
 - [RESTer](https://github.com/frigus02/RESTer) - Browser extension REST client for almost any web service.
 - [Flexiberry](https://flexiberry.dev) ([repo](https://github.com/flexiberry/flexiberry)) - Developer-first HTTP client built for sequential API workflows.
